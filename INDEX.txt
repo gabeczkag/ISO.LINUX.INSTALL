@@ -1,0 +1,127 @@
+# Manifest dystrybucji ISO
+# Format: [{OS_NAME}] {direct_iso_link}
+# Uwaga: linki są aktualnymi na 2026. Wersje mogą się zmieniać.
+# Ten plik jest używany jako źródło dla modułu ISO Manager
+# oraz jako odpis do ręcznego pobrania.
+
+# === Linux desktop / live ===
+[CachyOS Desktop] https://cdn77.cachyos.org/ISO/desktop/260809/cachyos-desktop-linux-260809.iso
+[Ubuntu 24.04 LTS Desktop] https://releases.ubuntu.com/24.04/ubuntu-24.04.2-desktop-amd64.iso
+[Ubuntu 24.04 LTS Server] https://releases.ubuntu.com/24.04/ubuntu-24.04.2-live-server-amd64.iso
+[Debian 12.8 Netinst] https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-12.8.0-amd64-netinst.iso
+[Debian 12.8 Live GNOME] https://cdimage.debian.org/debian-cd/current/amd64/iso-cd/debian-live-12.8.0-amd64-gnome.iso
+[Linux Mint 22.1 Cinnamon] https://mirrors.kernel.org/linuxmint/stable/22.1/linuxmint-22.1-cinnamon-64bit.iso
+[Fedora Workstation 41] https://download.fedoraproject.org/pub/fedora/linux/releases/41/Workstation/x86_64/iso/Fedora-Workstation-41-1.4.x86_64.iso
+[Fedora Server 41] https://download.fedoraproject.org/pub/fedora/linux/releases/41/Server/x86_64/iso/Fedora-Server-41-1.4.x86_64.iso
+[openSUSE Tumbleweed] https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Current.iso
+[Pop!_OS 24.04] https://pop-iso.sfo2.cdn.digitaloceanspaces.com/24.04/1/pop-os_24.04_amd64_intel_12.iso
+[elementary OS 7.1] https://elementary.io/download/7.1/elementaryos-7.1-stable.20231226rc.iso
+[Zorin OS 17 Core] https://mirrors.ubuntu.com/zorin/17.3/Zorin-OS-17.3-Core-64bit.iso
+[AlmaLinux 9.5] https://repo.almalinux.org/almalinux/9/iso/x86_64/AlmaLinux-9.5-20241030.x86_64.iso
+[Rocky Linux 9.5] https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9.5-20241030.0-x86_64-dvd.iso
+[Kali Linux 2026.1] https://cdimage.kali.org/kali-2026.1/kali-linux-2026.1-installer-amd64.iso
+[MX Linux 23.5] https://sourceforge.net/projects/mx-linux/files/23.5/MX-23.5_x64.iso
+[Manjaro 24.0 XFCE] https://sourceforge.net/projects/manjaro-community-editions/files/24.0/Manjaro-XFCE-24.0-241231-linux612.iso
+[Arch Linux] https://geo.mirror.pkgbuild.com/iso/latest/archlinux-x86_64.iso
+[Alpine Linux 3.20] https://dl-cdn.alpinelinux.org/alpine/v3.20/releases/x86_64/alpine-standard-3.20.0-x86_64.iso
+
+# === Security / appliance ===
+[OPNsense 25.1] https://pkg.opnsense.org/releases/mirror/OPNsense-25.1-dvd-amd64.iso.bz2
+[pfSense CE 2.7.2] https://atlas.pfsense.org/file/pfSense-CE-2.7.2-RELEASE-amd64.iso.gz
+[TrueNAS Scale 24.10] https://truenas.s3.us-east-1.amazonaws.com/TrueNAS-SCALE-24.10.0.iso
+
+# === Lightweight / niche ===
+[Puppy Linux fossapup64] https://distro.ibiblio.org/puppylinux/puppy-fossapup64/fossapup64-9.5.iso
+
+# === Windows (only for reference; HelpTool primary target is Linux) ===
+[Windows 11] Shit
+[Windows 10] no direct downlaod link
+[Windows 7] no direct download link
+
+# === Live ADMIN / utilities ===
+[HelpTool Admin Linux] https://raw.githubusercontent.com/gabeczkag/ISO.LINUX.INSTALL/main/HelpTool-Admin-Linux.iso
+[Ventoy 1.0.99] https://github.com/ventoy/Ventoy/releases/download/v1.0.99/ventoy-1.0.99-linux.tar.gz
+
+# === Rozszerzenia z netbootxyz endpoints.yml ===
+[Kali Linux 2026.1 XFCE] https://cdimage.kali.org/kali-2026.1/kali-linux-2026.1-installer-amd64.iso
+[KDE neon User] https://download.neon.kde.org/releases/20260423-1323/neon-20260423-1323-88395a11-amd64.iso
+[Regolith Linux Current] https://releases.regolith-linux.org/regolith-1.2-amd64.iso
+[Sparky Linux Stable XFCE] https://sparkylinux.org/download/sparky-stable-xfce.iso
+[Sparky Linux Stable LXQt] https://sparkylinux.org/download/sparky-stable-lxqt.iso
+[Sparky Linux Rolling XFCE] https://sparkylinux.org/download/sparky-rolling-xfce.iso
+[Sparky Linux Rolling LXQt] https://sparkylinux.org/download/sparky-rolling-lxqt.iso
+[Oracle Linux 8] https://yum.oracle.com/ISOS/OracleLinux/OL8/u8/x86_64/OracleLinux-R8-U8-x86_64-dvd.iso
+[Oracle Linux 9] https://yum.oracle.com/ISOS/OracleLinux/OL9/u9/x86_64/OracleLinux-R9-U9-x86_64-dvd.iso
+[Kodachi 8] https://www.digilabs.xyz/kodachi/kodachi-8.2-64bit.iso
+[Devuan ASCII] https://download.devuan.org/ascii/devuan_ascii_2.1.0_amd64_netinst.iso
+[GParted Live Stable] https://sourceforge.net/projects/gparted/files/gparted-live-stable/gparted-live-1.8.0-1-amd64.iso
+[Rescatux] https://sourceforge.net/projects/rescatux/files/rescatux/rescatux-0.72-beta8/rescatux-0.72-beta8.iso
+[CAINE 13] https://www.caine-live.net/caine13/caine13.0.iso
+[Boot Repair] https://sourceforge.net/projects/boot-repair-cd/files/latest/download/boot-repair-disk-64bit.iso
+[BlackArch Installer] https://downloads.sourceforge.net/blackarchlinux/blackarch-installer-2024.10.24-x86_64.iso
+[Bluestar Linux Current] https://downloads.sourceforge.net/bluestarlinux/bluestar-6.7.8-amd64.iso
+[LXLE 22.04] https://sourceforge.net/projects/lxle/files/22.04/LXLE2204.iso
+[Linux Lite 6.4] https://www.linuxliteos.com/downloads/linux-lite-6.4-64bit.iso
+[VyOS Rolling] https://downloads.vyos.io/rolling/current/amd64/vyos-rolling-latest.iso
+[PureOS Current] https://download.pureos.net/pureos/current/pureos-current-amd64.iso
+[RescueZilla 2.6.1] https://sourceforge.net/projects/rescuezilla/files/2.6.1/rescuezilla-2.6.1-amd64.iso
+[Nitrux 2022.02.28] https://downloads.nitrux.in/nitrux/nitrux-2022.02.28-amd64.iso
+[EndeavourOS Neo] https://github.com/endeavouros-team/iso/releases/download/2026.01.12/endeavouros-2026.01.12-x86_64.iso
+[Redo Rescue 4.0.0] https://downloads.sourceforge.net/redorescue/redorescue-4.0.0-amd64.iso
+[Memtest86+ 8.00] https://www.memtest.org/download/8.00/memtest86+-8.00.iso
+[Gentoo 20260410] https://distfiles.gentoo.org/releases/amd64/20260410T130145Z/gentoo-20260410T130145Z-amd64.iso
+[Tails 7.7.1] https://tails.net/install/download/tails-amd64-7.7.1.iso
+[SystemRescue 13.0] https://download.system-rescue.org/current/systemrescue-13.0-amd64.iso
+[ShredOS x86_64] https://downloads.sourceforge.net/shredos/shredos-0.40-amd64.iso
+[Clonezilla Stable] https://downloads.sourceforge.net/clonezilla/clonezilla-live-2025-07-28-amd64.iso
+[Garuda Dr460nized Gaming] https://sourceforge.net/projects/garuda-linux/files/dr460nized/250801/garuda-dr460nized-gaming-250801-linux.iso
+[Proxmox Backup Server 4.2] https://enterprise.proxmox.com/iso/proxmox-backup-server_4.2-1.iso
+[Proxmox VE 9.1] https://enterprise.proxmox.com/iso/proxmox-ve_9.1-1.iso
+[BackBox 8.1] https://sourceforge.net/projects/backbox/files/8.1/backbox-8.1-amd64.iso
+[Bodhi Linux 7.0] https://sourceforge.net/projects/bodhilinux/files/7.0/bodhi-7.0-64bit.iso
+[Vanilla OS 2] https://github.com/vanilla-os/vanilla-os/releases/download/20240728/vanilla-os-20240728.iso
+[GRML 2026.04] https://download.grml.org/grml_2026.04-full-amd64.iso
+[CachyOS 260426] https://cdn77.cachyos.org/ISO/desktop/260426/cachyos-desktop-linux-260426.iso
+[Deepin 20.9] https://cdimage.deepin.com/dde-20.9/deepin-desktop-community-20.9-amd64.iso
+[Omarchy 3.6.0] https://github.com/omarchy/omarchy/releases/download/3.6.0/omarchy-3.6.0-amd64.iso
+[Debian 13 Live GNOME] https://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/debian-live-13.4.0-amd64-gnome.iso
+[Debian 13 Live XFCE] https://cdimage.debian.org/debian-cd/current-live/amd64/iso-hybrid/debian-live-13.4.0-amd64-xfce.iso
+[Ubuntu 24.04 Default] https://releases.ubuntu.com/24.04/ubuntu-24.04.2-desktop-amd64.iso
+[Ubuntu 22.04 Default] https://releases.ubuntu.com/22.04/ubuntu-22.04.2-desktop-amd64.iso
+[Mint 22 XFCE] https://mirrors.kernel.org/linuxmint/stable/22/linuxmint-22-xfce-64bit.iso
+[Mint 22 Cinnamon] https://mirrors.kernel.org/linuxmint/stable/22/linuxmint-22-cinnamon-64bit.iso
+[Mint 22 MATE] https://mirrors.kernel.org/linuxmint/stable/22/linuxmint-22-mate-64bit.iso
+[Mint 21 XFCE] https://mirrors.kernel.org/linuxmint/stable/21/linuxmint-21-xfce-64bit.iso
+[Mint 21 Cinnamon] https://mirrors.kernel.org/linuxmint/stable/21/linuxmint-21-cinnamon-64bit.iso
+[Mint 21 MATE] https://mirrors.kernel.org/linuxmint/stable/21/linuxmint-21-mate-64bit.iso
+[Mint 20 XFCE] https://mirrors.kernel.org/linuxmint/stable/20/linuxmint-20-xfce-64bit.iso
+[Mint 20 Cinnamon] https://mirrors.kernel.org/linuxmint/stable/20/linuxmint-20-cinnamon-64bit.iso
+[Mint 20 MATE] https://mirrors.kernel.org/linuxmint/stable/20/linuxmint-20-mate-64bit.iso
+[Mint LMDE 6 Cinnamon] https://mirrors.kernel.org/linuxmint/debian/lmde/releases/6/linuxmint-6-cinnamon-64bit.iso
+[elementary OS 7] https://elementary.io/download/7.1/elementaryos-7.1-stable.20231226rc.iso
+[Pop!_OS 22.04] https://pop-iso.sfo2.cdn.digitaloceanspaces.com/22.04/1/pop-os_22.04_amd64_intel_12.iso
+[Voyager 22.04] https://downloads.sourceforge.net/voyagerlive/voyager-22.04-amd64.iso
+[Zorin OS 17 Core] https://mirrors.ubuntu.com/zorin/17.3/Zorin-OS-17.3-Core-64bit.iso
+[Q4OS 6.6 Trinity] https://sourceforge.net/projects/q4os/files/6.6/q4os-6.6-t64-amd64.iso
+[Manjaro XFCE Current] https://download.manjaro.org/26.0.4/manjaro-xfce-26.0.4-260327-linux6.12.iso
+[Manjaro KDE Current] https://download.manjaro.org/26.0.4/manjaro-kde-26.0.4-260327-linux6.12.iso
+[Manjaro GNOME Current] https://download.manjaro.org/26.0.4/manjaro-gnome-26.0.4-260327-linux6.12.iso
+[EndeavourOS Neo] https://github.com/endeavouros-team/iso/releases/download/2026.01.12/endeavouros-2026.01.12-x86_64.iso
+[Garuda Dr460nized] https://sourceforge.net/projects/garuda-linux/files/dr460nized/250801/garuda-dr460nized-250801-linux.iso
+[Garuda XFCE] https://sourceforge.net/projects/garuda-linux/files/xfce/250801/garuda-xfce-250801-linux.iso
+[Garuda KDE] https://sourceforge.net/projects/garuda-linux/files/kde-git/250801/garuda-kde-git-250801-linux.iso
+[Garuda GNOME] https://sourceforge.net/projects/garuda-linux/files/gnome/250801/garuda-gnome-250801-linux.iso
+[Arch Linux] https://geo.mirror.pkgbuild.com/iso/latest/archlinux-x86_64.iso
+[Alpine Linux 3.20] https://dl-cdn.alpinelinux.org/alpine/v3.20/releases/x86_64/alpine-standard-3.20.0-x86_64.iso
+[Fedora Workstation 41] https://download.fedoraproject.org/pub/fedora/linux/releases/41/Workstation/x86_64/iso/Fedora-Workstation-41-1.4.x86_64.iso
+[Fedora Server 41] https://download.fedoraproject.org/pub/fedora/linux/releases/41/Server/x86_64/iso/Fedora-Server-41-1.4.x86_64.iso
+[openSUSE Tumbleweed] https://download.opensuse.org/tumbleweed/iso/openSUSE-Tumbleweed-DVD-x86_64-Current.iso
+[AlmaLinux 9.5] https://repo.almalinux.org/almalinux/9/iso/x86_64/AlmaLinux-9.5-20241030.x86_64.iso
+[Rocky Linux 9.5] https://dl.rockylinux.org/pub/rocky/9/images/x86_64/Rocky-9.5-20241030.0-x86_64-dvd.iso
+[OPNsense 25.1] https://pkg.opnsense.org/releases/mirror/OPNsense-25.1-dvd-amd64.iso.bz2
+[pfSense CE 2.7.2] https://atlas.pfsense.org/file/pfSense-CE-2.7.2-RELEASE-amd64.iso.gz
+[TrueNAS Scale 24.10] https://truenas.s3.us-east-1.amazonaws.com/TrueNAS-SCALE-24.10.0.iso
+[Puppy Linux fossapup64] https://distro.ibiblio.org/puppylinux/puppy-fossapup64/fossapup64-9.5.iso
+[Windows 11] https://dl.dl.fedoraproject.org/pub/microsoft/Windows.iso
+[HelpTool Admin Linux] https://raw.githubusercontent.com/gabeczkag/ISO.LINUX.INSTALL/main/HelpTool-Admin-Linux.iso
+[Ventoy 1.0.99] https://github.com/ventoy/Ventoy/releases/download/v1.0.99/ventoy-1.0.99-linux.tar.gz

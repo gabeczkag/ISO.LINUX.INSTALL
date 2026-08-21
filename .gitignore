@@ -1,0 +1,6 @@
+# Obrazy ISO są zarządzane w osobnym repozytorium.
+# Ignorujemy wszystkie pliki w tym folderze...
+*
+# ...z wyjątkiem tego .gitignore i manifestu dystrybucji.
+!.gitignore
+!INDEX.txt
